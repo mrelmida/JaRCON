@@ -1,0 +1,23 @@
+# Binaries
+jarcon
+jarcon.exe
+jarcon-linux
+jarcon-windows.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Configuration files
+config.yaml
+keybindings.yaml
+
+# Log files
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+.jarconcli/
+.antigravitycli/
